@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Stack build artifacts
+.stack-work/
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+
+# Cabal
+dist/
+dist-newstyle/
+cabal.project.local
+
+# IDE
+.vscode/
+.idea/
